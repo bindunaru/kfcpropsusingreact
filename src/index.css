@@ -1,0 +1,171 @@
+#list1
+{
+    background-color: white;
+    height: 30px;
+}
+
+#list1 ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+}
+#location
+{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#set button
+{
+    border-radius: 20px;
+    background-color:black ;
+    color: white;
+}
+#list2
+{
+    background-color: white;
+    height: 40px;
+}
+#list2 ul
+{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    margin: 25px;
+}
+#list3
+{
+    color: white;
+    height: 50px;
+    background-color: black;
+}
+#list3 ul{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 15px;
+    padding: 12px;
+}
+#list3 li{
+    list-style: none;
+}
+#start button
+{
+    background-color: red;
+    border-radius: 20px;
+    width: 100px;
+    height: 26px;
+    color: white;
+    border: 0px solid red;
+}   
+
+#text h3{
+    align-items: center;
+    text-align: center;
+}
+#cart
+{
+    background-color: red;
+    height: 500px;
+    width: 500px;
+}
+#table {
+  width: calc(100% - 100px); /* 50px left & right */
+  margin: 0 50px;
+  border-collapse: collapse;
+  table-layout: auto; /* allow flexible widths */
+}
+
+#table th {
+  text-align: center;
+  vertical-align: top;
+  padding: 5px;
+}
+
+#table th img {
+  width: 100%;          /* fill the cell */
+  max-width: 300px;     /* cap maximum size */
+  height: auto;         /* maintain aspect ratio */
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 10px auto;
+}
+#banner
+{
+    margin-top: 50px;
+    padding-left: 70px;
+}
+#banner h1{
+    
+    width: 10px;
+    height: 30px;
+    color: red;
+}
+#banner h3{
+    justify-content: center;
+}
+/* Container for all carts */
+#cart-container {
+  display: flex;
+  flex-wrap: wrap;              /* allow multiple rows */
+  gap: 20px;                     /* space between carts */
+  justify-content: space-between; /* distribute evenly across the row */
+  margin: 0 50px;                /* 50px left & right gap */
+}
+
+/* Each cart */
+#cart {
+  flex: 1 1 calc(25% - 15px);   /* 4 carts per row, adjust for gap */
+  max-width: 250px;              /* optional max width */
+  background-color: white;
+  border: 2px solid black;
+  border-radius: 18px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;        /* stack image + text vertically */
+}
+
+/* Image inside cart */
+#cart img {
+  width: 100%;
+  height: 200px;                /* uniform height */
+  object-fit: cover;
+  border-radius: 18px 18px 0 0;
+}
+
+/* Cart text */
+.cart-body {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+#footerdiv
+{
+    background-color: black;
+    color: white;
+    width: 5000px;
+}
+#footerdiv2
+{
+    margin-top: 50px;
+    padding-left: 70px;
+    list-style: none;
+}
+#footerdiv2 ul
+{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+}
+#footerdiv2 img
+{
+ width: 50px;
+ height: 50px;
+}
+#footerdiv2 button
+{
+    width: 160px;
+    height: 70px;
+    border-radius: 50px;
+    gap: 20px;
+}
